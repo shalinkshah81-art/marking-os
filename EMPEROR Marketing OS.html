@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EMPEROR Marketing OS</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f4ef;--card:#fff;--tx:#1b1a17;--mu:#6b675e;--ac:#b8860b;--ac2:#1f3a5f;--bd:#e2ddd0;--ok:#2e7d4f;--wa:#c0392b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14130f;--card:#201e18;--tx:#f1ede2;--mu:#a39e8f;--ac:#e0b43c;--ac2:#8fb4e8;--bd:#37332a;--ok:#5fc98a;--wa:#ef7a6c}}
+:root[data-theme="dark"]{--bg:#14130f;--card:#201e18;--tx:#f1ede2;--mu:#a39e8f;--ac:#e0b43c;--ac2:#8fb4e8;--bd:#37332a;--ok:#5fc98a;--wa:#ef7a6c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:16px 18px 8px}
+h1{font-size:20px;margin:0;letter-spacing:.12em}h1 span{color:var(--ac)}
+.sub{color:var(--mu);font-size:12px}
+nav{display:flex;gap:6px;padding:6px 14px;overflow-x:auto;border-bottom:1px solid var(--bd)}
+nav button{background:none;border:1px solid var(--bd);color:var(--tx);padding:7px 12px;border-radius:20px;cursor:pointer;white-space:nowrap;font-size:13px}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+main{padding:14px;max-width:1100px;margin:auto}
+.g{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px}
+.c h3{margin:0 0 6px;font-size:15px}.k{font-size:26px;font-weight:700;color:var(--ac2)}
+.mu{color:var(--mu);font-size:12.5px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:left;white-space:nowrap}th{color:var(--mu);font-weight:600}
+input,select{background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:6px;padding:5px 7px;font:inherit;font-size:13px;width:90px}
+.w{width:100%}
+button.b{background:var(--ac2);color:#fff;border:0;border-radius:6px;padding:7px 12px;cursor:pointer;font-size:13px}
+button.b.s{background:var(--bd);color:var(--tx)}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:11.5px;background:var(--bd)}
+.hot{background:var(--wa);color:#fff}.go{background:var(--ok);color:#fff}
+.bar{height:7px;border-radius:4px;background:var(--bd);overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
+pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:10px;font-size:12.5px;max-height:260px;overflow:auto;margin:6px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}
+h2{font-size:17px;margin:4px 0 10px}
+</style></head><body>
+<header><h1>EMPER<span>OR</span></h1><div class="sub">Marketing Operating System · Photocopier parts &amp; consumables · Canon · Konica Minolta · Kyocera · HP</div></header>
+<nav id="nav"></nav><main id="m"></main>
+<script>
+var S={tab:"dash",duty:15,freight:8,lead:2,safety:.3,leads:[],
+parts:[
+["Canon","iR2520/2525/2530","Toner NPG-59 class",120,1450,780,25],
+["Canon","iR2520/2525/2530","Drum unit",60,3900,2100,14],
+["Canon","iR2006N/2004","Fuser film + pressure roller set",70,1500,820,12],
+["Canon","iR4545/4551","Pickup/feed/separation roller kit",90,650,320,30],
+["Konica Minolta","Bizhub 226/227/287","Toner TN-323 class",110,1500,820,20],
+["Konica Minolta","Bizhub 226/227/287","Drum unit",50,4300,2300,10],
+["Konica Minolta","Bizhub 223/283","Developer unit",30,3900,2200,6],
+["Kyocera","TASKalfa 1800/2200","Toner TK-4109 class",100,1650,900,18],
+["Kyocera","TASKalfa 1800/2200","Drum unit",40,4000,2250,7],
+["Kyocera","ECOSYS M2040/M2635","Fuser unit",25,6200,3600,4],
+["HP","LaserJet M1136/M126","Toner 85A class",140,620,330,45],
+["HP","LaserJet 1020/M1005","Toner 12A class",90,640,340,30],
+["HP","LaserJet M401/M426","Fuser assembly",20,5200,3000,4]
+]};
+var P=[["Independent service engineers","Fast repair-and-replace work; need parts same day; buy 1 to 5 pieces; price and availability decide. WhatsApp-first.","Very high","Repeat orders, small-town reach"],
+["Copier dealers & refurbishers","Buy used A3 machines (Canon iR, Konica Bizhub) and recondition them; need drums, rollers and fuser kits in volume.","High","Bulk, repeat, credit terms"],
+["Rental & AMC providers","Rental plans (about ₹2,000 to ₹4,500 a month for B&W A3) include toner and basic parts, so parts cost is their margin. They want landed-cost pricing.","High","Largest recurring volume"],
+["Xerox / print shops","Run 1 to 3 machines hard; consumables weekly. Loyal to price and delivery speed, not brand.","Medium","Many buyers, small tickets"],
+["Govt & institutional contractors","Tenders require AMC with genuine spares and resident engineers; need verified supply.","Medium","Slow cash, large orders"],
+["Corporate office admins","Usually served by OEM service; reachable mainly through AMC partners.","Low","Use as a lead source for partners"]];
+var CH=[["IndiaMART / TradeIndia listings + BuyLeads",40,3500],["WhatsApp Business catalogue + broadcast",120,1500],["Google Search + Maps (parts by model)",60,9000],["YouTube repair how-to videos",30,6000],["Facebook / Instagram groups & Reels",35,5000],["Direct visits / dealer meets by city",12,8000],["Tender portals (GeM, CPPP)",3,2000]];
+var AG=[["Demand Scout","Daily","Scans BuyLeads for your four brands and scores them by model, city and part."],["Import Advisor","Weekly","Recomputes reorder quantity and landed cost; flags parts below lead-time cover."],["Lead Qualifier","On new lead","Scores each lead by segment, volume and city and sets the next action."],["WhatsApp Nurturer","Daily","Drafts follow-ups and re-order reminders in Hindi, Gujarati or English."],["Price Watcher","Weekly","Compares your selling price with competitor listings and suggests changes."],["Content Engine","Weekly","Writes model-wise fix posts, YouTube scripts and catalogue copy."]];
+function inr(n){return "₹"+Math.round(n).toLocaleString("en-IN")}
+function calc(p){var d=p[3],l=p[5]*(1+S.duty/100+S.freight/100),mg=p[4]-l,mp=mg/p[4],need=Math.max(0,Math.ceil(d*(S.lead+1)*(1+S.safety)-p[6])),vel=Math.min(d/140,1),sc=Math.round(vel*45+Math.min(Math.max(mp,0),.5)/.5*35+(need>0?20:0));return{land:l,mg:mg,mp:mp,need:need,sc:sc,cost:need*l,profit:need*mg}}
+function save(){try{localStorage.setItem("emp2",JSON.stringify({leads:S.leads,parts:S.parts,duty:S.duty,freight:S.freight,lead:S.lead,safety:S.safety}))}catch(e){}}
+try{var o=JSON.parse(localStorage.getItem("emp2")||"null");if(o)for(var k in o)S[k]=o[k]}catch(e){}
+var T={dash:"Dashboard",aud:"Audience",dem:"Demand & Import",lg:"Lead Gen",ag:"Agents"};
+function go(t){S.tab=t;render()}
+function render(){document.getElementById("nav").innerHTML=Object.keys(T).map(function(k){return '<button class="'+(S.tab==k?"on":"")+'" onclick="go(\''+k+'\')">'+T[k]+"</button>"}).join("");document.getElementById("m").innerHTML=V[S.tab]()}
+function ni(i,j,v){return '<td><input type="number" value="'+v+'" onchange="S.parts['+i+']['+j+']=+this.value;save();render()"></td>'}
+var V={};
+V.dash=function(){var rows=S.parts.map(calc),inv=0,pr=0,imp=0;rows.forEach(function(r){inv+=r.cost;pr+=r.profit;if(r.need>0)imp++});var hot=S.leads.filter(function(l){return l.score>=70}).length;
+var top=S.parts.map(function(p,i){return[p,rows[i]]}).sort(function(a,b){return b[1].sc-a[1].sc}).slice(0,3);
+return '<div class="g"><div class="c"><div class="mu">Import budget needed now</div><div class="k">'+inr(inv)+'</div></div><div class="c"><div class="mu">Gross profit on that stock</div><div class="k">'+inr(pr)+'</div></div><div class="c"><div class="mu">Parts to import or reorder</div><div class="k">'+imp+' / '+S.parts.length+'</div></div><div class="c"><div class="mu">Hot leads / total</div><div class="k">'+hot+' / '+S.leads.length+'</div></div></div><h2 style="margin-top:18px">Import first</h2><div class="c"><ol>'+top.map(function(x){return "<li><b>"+x[1].need+" pcs</b> — "+x[0][0]+" "+x[0][2]+" ("+x[0][1]+"), margin "+Math.round(x[1].mp*100)+"%, score "+x[1].sc+"</li>"}).join("")+'</ol></div><p class="mu">Demand, prices and stock are starting estimates. Replace them in Demand &amp; Import with your real supplier quotes and sales history. Data saves in this browser only.</p>'}
+V.aud=function(){return '<h2>Target audience research</h2><p class="mu">Evidence: IndiaMART buy-leads for Canon, Konica Minolta (C226i, 205i, C250i) and Kyocera machines come from small and mid-size cities such as Motihari, Dharwad, Hospet, Margao, Imphal, Jodhpur and Guwahati, mostly for used or refurbished A3 machines for business use. Rental plans bundle toner and basic parts, and government AMC tenders require genuine spares and resident engineers. Parts demand therefore follows the installed base of used A3 machines and the people who keep them running.</p><div class="g">'+P.map(function(p){return '<div class="c"><h3>'+p[0]+' <span class="tag '+(p[2]=="Very high"?"hot":"")+'">'+p[2]+'</span></h3><div class="mu">'+p[1]+'</div><p><b>Why it matters:</b> '+p[3]+'</p></div>'}).join("")+'</div><div class="c" style="margin-top:12px"><h3>Positioning for EMPEROR</h3><div class="mu">Model-wise parts finder, same-day dispatch, landed-cost pricing for bulk buyers, WhatsApp-first ordering, quality guarantee and clear compatibility lists. Lead with Canon iR and Konica Bizhub families, then Kyocera TASKalfa and HP LaserJet.</div></div>'}
+V.dem=function(){var h='<h2>Demand, quantity &amp; price</h2><div class="row mu">Duty+tax % <input type="number" value="'+S.duty+'" onchange="S.duty=+this.value;save();render()"> Freight % <input type="number" value="'+S.freight+'" onchange="S.freight=+this.value;save();render()"> Lead time (months) <input type="number" value="'+S.lead+'" onchange="S.lead=+this.value;save();render()"> Safety <input type="number" step=".1" value="'+S.safety+'" onchange="S.safety=+this.value;save();render()"></div><div class="tw"><table><tr><th>Brand</th><th>Model</th><th>Part</th><th>Demand/mo</th><th>Sell ₹</th><th>FOB ₹</th><th>Stock</th><th>Landed</th><th>Margin</th><th>Order qty</th><th>Cost</th><th>Score</th><th>Action</th></tr>';
+S.parts.forEach(function(p,i){var r=calc(p);h+='<tr><td>'+p[0]+'</td><td>'+p[1]+'</td><td>'+p[2]+'</td>'+ni(i,3,p[3])+ni(i,4,p[4])+ni(i,5,p[5])+ni(i,6,p[6])+'<td>'+inr(r.land)+'</td><td>'+Math.round(r.mp*100)+'%</td><td><b>'+r.need+'</b></td><td>'+inr(r.cost)+'</td><td><div class="bar"><i style="width:'+r.sc+'%"></i></div>'+r.sc+'</td><td>'+(r.need>0&&r.sc>=60?'<span class="tag hot">IMPORT NOW</span>':r.need>0?'<span class="tag go">Reorder</span>':'<span class="tag">Covered</span>')+'</td></tr>'});
+return h+'</table></div><p class="mu">Order qty = demand × (lead time + 1 month) × (1 + safety) − stock. Score = demand speed 45% + margin 35% + stock urgency 20%. Landed cost = FOB × (1 + duty + freight). All numbers are placeholders to replace with your own data.</p>'}
+V.lg=function(){var tot=0,h='<h2>Lead generation channels</h2><div class="tw"><table><tr><th>Channel</th><th>Leads/mo (target)</th><th>Monthly spend</th><th>Cost/lead</th></tr>';
+CH.forEach(function(c){tot+=c[1];h+='<tr><td>'+c[0]+'</td><td>'+c[1]+'</td><td>'+inr(c[2])+'</td><td>'+inr(c[2]/c[1])+'</td></tr>'});
+h+='</table></div><p class="mu">Planning targets, not measured results: about '+tot+' leads a month in total.</p><div class="g" style="margin-top:10px"><div class="c"><h3>Add lead</h3><div class="row"><input class="w" id="ln" placeholder="Name / shop"><input class="w" id="lc" placeholder="City"><select class="w" id="ls"><option>Service engineer</option><option>Dealer / refurbisher</option><option>Rental / AMC</option><option>Print shop</option><option>Govt contractor</option></select><select class="w" id="lb"><option>Canon</option><option>Konica Minolta</option><option>Kyocera</option><option>HP</option></select><input class="w" id="lq" type="number" placeholder="Monthly pcs needed"><button class="b" onclick="addL()">Add &amp; score</button></div></div><div class="c"><h3>WhatsApp message generator</h3><select class="w" id="mt"><option value="0">First contact</option><option value="1">Follow-up</option><option value="2">Re-order reminder</option></select><div class="row"><button class="b" onclick="msg()">Generate</button><button class="b s" onclick="try{navigator.clipboard.writeText(document.getElementById(\'mo\').textContent)}catch(e){}">Copy</button></div><pre id="mo">Choose a type and press Generate.</pre></div></div><h2 style="margin-top:14px">Pipeline</h2><div class="tw"><table><tr><th>Lead</th><th>City</th><th>Segment</th><th>Brand</th><th>Pcs/mo</th><th>Score</th><th>Stage</th><th></th></tr>';
+S.leads.forEach(function(l,i){h+='<tr><td>'+l.n+'</td><td>'+l.c+'</td><td>'+l.s+'</td><td>'+l.b+'</td><td>'+l.q+'</td><td><span class="tag '+(l.score>=70?'hot':'')+'">'+l.score+'</span></td><td><select onchange="S.leads['+i+'].st=this.value;save()">'+["New","Contacted","Quoted","Won","Lost"].map(function(x){return '<option'+(x==l.st?' selected':'')+'>'+x+'</option>'}).join('')+'</select></td><td><button class="b s" onclick="S.leads.splice('+i+',1);save();render()">×</button></td></tr>'});
+return h+'</table></div>'}
+function addL(){var q=+document.getElementById("lq").value||0,s=document.getElementById("ls").value,w={"Service engineer":25,"Dealer / refurbisher":30,"Rental / AMC":35,"Print shop":15,"Govt contractor":20}[s]||10;
+S.leads.push({n:document.getElementById("ln").value||"Unnamed",c:document.getElementById("lc").value,s:s,b:document.getElementById("lb").value,q:q,score:Math.min(100,w+Math.min(q,60)+25),st:"New"});save();render()}
+function msg(){var x=["Namaste! This is EMPEROR — photocopier parts for Canon, Konica Minolta, Kyocera and HP. Tell me your machine model and the part you need, and I will send price and dispatch time today.","Hello, following up on the parts list I sent. Stock is available for your model and I can quote a bulk rate for 10+ pieces. Shall I reserve it for you?","Hello! Your toner and drum stock from the last order may be running low. Want me to repeat the same order with fast dispatch?"];document.getElementById("mo").textContent=x[+document.getElementById("mt").value]}
+V.ag=function(){return '<h2>Agentic automation</h2><p class="mu">Each agent is a workflow that runs on your data in this app. To run them live and unattended, connect the WhatsApp Business API, IndiaMART lead feed and a scheduler; the logic here is the blueprint.</p><div class="g">'+AG.map(function(a,i){return '<div class="c"><h3>'+a[0]+' <span class="tag">'+a[1]+'</span></h3><div class="mu">'+a[2]+'</div><div class="row"><button class="b" onclick="run('+i+')">Run now</button></div><pre id="a'+i+'" style="display:none"></pre></div>'}).join('')+'</div>'}
+function run(i){var el=document.getElementById("a"+i),r=S.parts.map(function(p){return[p,calc(p)]}).sort(function(a,b){return b[1].sc-a[1].sc}),o="";
+if(i==0)o="Top demand signals:\n"+r.slice(0,4).map(function(x){return "- "+x[0][0]+" "+x[0][2]+": "+x[0][3]+"/mo"}).join("\n");
+else if(i==1)o="Import now:\n"+r.filter(function(x){return x[1].need>0}).slice(0,5).map(function(x){return "- "+x[0][0]+" "+x[0][2]+": order "+x[1].need+" pcs, cost "+inr(x[1].cost)}).join("\n");
+else if(i==2)o=S.leads.length?"Scored "+S.leads.length+" leads. Hot: "+(S.leads.filter(function(l){return l.score>=70}).map(function(l){return l.n}).join(", ")||"none yet"):"No leads yet. Add leads in Lead Gen.";
+else if(i==3)o="Follow-up drafts queued for "+S.leads.filter(function(l){return l.st=="Quoted"}).length+" quoted leads.";
+else if(i==4)o="Margins under 35%:\n"+(r.filter(function(x){return x[1].mp<.35}).map(function(x){return "- "+x[0][0]+" "+x[0][2]+" ("+Math.round(x[1].mp*100)+"%)"}).join("\n")||"None");
+else o="Content ideas:\n- Replace the fuser film on Canon iR2520\n- Konica Bizhub 227 drum change in 5 minutes\n- Kyocera TASKalfa 1800 toner fitting guide";
+el.style.display="block";el.textContent=o}
+render();
+</script></body></html>
